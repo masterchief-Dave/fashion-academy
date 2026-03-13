@@ -1,0 +1,38 @@
+body {
+  font-family: poppins;
+}
+
+nav {
+  margin: 0px 100px;
+}
+
+.navbar__list {
+  display: flex;
+  align-items: center;
+  gap: 65px;
+}
+
+.navbar__list>li {
+  list-style: none;
+  font-size: 22px;
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+button {
+  width: 134px;
+  height: 62px;
+  outline: none;
+  color: #FEFEFE;
+  background-color: #000;
+  border: none;
+  border-radius: 7px;
+  font-family: poppins;
+  font-size: 24px;
+  font-weight: 500;
+}
